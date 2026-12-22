@@ -1,0 +1,97 @@
+{
+  "inputs": {
+    "bks.json": "e5a561734eb352b37a42ef1ca82b36a14b83fed135d874ea58bdda70298782f0",
+    "solutions.json": "4d5135f63fc51b8bb831edfb87f2650e90af2efff94ab1b219ffecdb17069868",
+    "ta30js.txt": "b5ebe1120411a1fa6b562f25dc5a23418700cdbfe93d000149236e3d54d14fa6",
+    "ta32js.txt": "5c4fdf2428cee41ea90cc06ba4bbd166227eec892d24019e945ad5002c0e3462",
+    "ta40js.txt": "1b71da0bbbab761121d3df73e4c8f7e91bc4c17f46dd9f3606109704e35b4986",
+    "ta41js.txt": "b8491f6f3f598e387b995d4deecd672d659db38c9c8eae645560a616cd1657a0",
+    "ta42js.txt": "3a57630ad165a449c4716ce6891bf3a1065bbe72f2d5720895a38a71cc618eb5",
+    "ta43js.txt": "f9fa89d962b6031e9b9d165c08306d13f17d63abc02a2c8fa3d74199b8c8d2a1",
+    "ta44js.txt": "8a29ebb48ca456835732f71f8e0d9e2b447b688937cec021b83d4144bb28fa99",
+    "ta46js.txt": "80d82ca8f08a1057291e40f72027822533e59ecc9440f428060b87961a11da9e",
+    "ta47js.txt": "12109cde4dc79bc98cc1bdb504b4881ca383e41b0480113898c46383dac54922",
+    "ta48js.txt": "1e18dcfbd542fa999a213fb0da21c8bc22f993d6a1e2ae4a253e355a31b00666",
+    "ta49js.txt": "41532f7b04fe95dea6d7650f5dc7ff72752bc2f32a10050968bf496bbb1a1ebc",
+    "ta50js.txt": "9cd52e689ae2305ede04b18c4f4d12b1e72360f1eb92e8260946ae3406a119f2"
+  },
+  "instances": {
+    "ta30": {
+      "target": 1583,
+      "proofs": {
+        "3": "5a65065ad5bd864bcd4c8788bde1e2d89ba496baa7c802a81301ee667d01d884"
+      }
+    },
+    "ta32": {
+      "target": 1782,
+      "proofs": {
+        "3": "c22e6379529eaa61309c3965bcc883204cd1a45bc4a8af553acc374d6ceaf8bc",
+        "4": "fa7c0439bc2a8d60fc8fb611e47462a3a82fc3c027b59d56cebcd8a560255668"
+      }
+    },
+    "ta40": {
+      "target": 1668,
+      "proofs": {
+        "3": "c22e6379529eaa61309c3965bcc883204cd1a45bc4a8af553acc374d6ceaf8bc",
+        "4": "3eae5fd749669a4572d2a60968e4e2f1ef0e2be3a0bbfc14a2ba5507a78111b6"
+      }
+    },
+    "ta41": {
+      "target": 2004,
+      "proofs": {
+        "3": "356e7d970905a7d455e73df3db742281e51aca6cf153379f3a8c438c670fe8ea"
+      }
+    },
+    "ta42": {
+      "target": 1936,
+      "proofs": {
+        "3": "68f7a7db3a237e0f1da326b47109d89f54c6a49948276c7333b99c0db825313a"
+      }
+    },
+    "ta43": {
+      "target": 1845,
+      "proofs": {
+        "3": "ce2b28d1640347e14d17f1e64076e2d5e1fbdb3094b1cb22765c38da0607b196"
+      }
+    },
+    "ta44": {
+      "target": 1977,
+      "proofs": {
+        "3": "3e049ce606ccc5d4bca558f2899a14d2ee01ea399b5ef0f5143a0a2b34a1a2d1",
+        "4": "d500bcd39864d43447188ae352fe907f6af903841e4dd0818300e949c236cbed"
+      }
+    },
+    "ta46": {
+      "target": 2001,
+      "proofs": {
+        "3": "4e4de3b0d64ed8ecb93ab5a2ed0ab9b514e7261d7cb81cf25645ba8364707d4e",
+        "4": "ad296e7cb1f10db1712af6905cdc035900d51832339c123c849ad417a4629f6e"
+      }
+    },
+    "ta47": {
+      "target": 1888,
+      "proofs": {
+        "3": "2cc692d616f2d721dfaf05e651d053df3df4b4de6a51e7567f42aa1a62d2f835",
+        "4": "9a9baea8fa8d63afbd28c6c572c7761e0648d265f130a6fd770a0e7f20a88ec1"
+      }
+    },
+    "ta48": {
+      "target": 1936,
+      "proofs": {
+        "3": "f433b10882996c1978699741bb8c0a0d99713683fa3660d73754f02e3e7f078b"
+      }
+    },
+    "ta49": {
+      "target": 1959,
+      "proofs": {
+        "3": "2741143ad3d30a07104202b57e02f89aa046549fe7d502efa835417359c58a35"
+      }
+    },
+    "ta50": {
+      "target": 1922,
+      "proofs": {
+        "3": "a6bd071eeb797d6f5110380e6c14b699839bc0efefbf8c50e1c93b1f38f136d1"
+      }
+    }
+  }
+}
