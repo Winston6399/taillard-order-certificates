@@ -1,0 +1,44 @@
+{
+  "ta30_2_4": {
+    "checks": 102494,
+    "covered": 4845,
+    "masks": 3410,
+    "status": "PASS",
+    "cpu": 1587.59375
+  },
+  "ta30_3_1": {
+    "checks": 19082,
+    "covered": 20,
+    "masks": 20,
+    "status": "PASS",
+    "cpu": 158.891
+  },
+  "ta40_2_10": {
+    "checks": 51763,
+    "covered": 3003,
+    "masks": 1191,
+    "status": "PASS",
+    "cpu": 1963.359375
+  },
+  "ta40_3_3": {
+    "checks": 16952,
+    "covered": 455,
+    "masks": 230,
+    "status": "PASS",
+    "cpu": 405.797
+  },
+  "ta44_2_7": {
+    "checks": 75484,
+    "covered": 77520,
+    "masks": 4374,
+    "status": "PASS",
+    "cpu": 4470.5625
+  },
+  "ta44_3_2": {
+    "checks": 4284,
+    "covered": 190,
+    "masks": 190,
+    "status": "PASS",
+    "cpu": 99.234
+  }
+}
