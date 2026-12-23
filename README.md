@@ -77,3 +77,5 @@ The contribution here is a concrete set of machine-order exclusions with small r
 Run `python test_verify.py` without any downloads. The tests compare the state graph against explicit permutations for every n from 2 to 7 at r = 2, 3 and 4. They also exercise a two-job instance with optimum 7 and reject an invalid proof, a missing branch and a cyclic reference.
 
 See also [how many machines must change](width/README.md) for stronger results on ta30, ta40 and ta44.
+
+[Three sharp bounds on ta40](frontier/README.md) pairs an improvement from 1673 to 1672 with matching exclusion proofs for a separate, project-generated reference.
